@@ -1,5 +1,5 @@
 # Prometheus monitoring tool.
-# Antman - Milkyway
+# Antman - Earth - Milky Way
 
 #!/bin/bash
 
