@@ -1,5 +1,5 @@
 # Create a new git (directory) repository and initialize the repository.
-# Anthony Morales - California
+# Antman - Earth - Milky Way
 
 #!/bin/bash
 
