@@ -1,5 +1,5 @@
-# wget based install for prometheus.
-# Antman - Milkyway
+# wget-based install for prometheus.
+# Antman - Earth - Milk Way
 
 #!/bin/bash
 
