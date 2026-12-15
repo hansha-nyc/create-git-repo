@@ -1,7 +1,7 @@
-#!/bin/bash
-
 # Create a new git (directory) repository and initialize the repository.
 # Anthony Morales - California
+
+#!/bin/bash
 
 echo "New Git repo will be created and initialized"
 
